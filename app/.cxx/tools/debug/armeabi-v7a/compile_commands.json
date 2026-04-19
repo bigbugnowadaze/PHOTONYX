@@ -1,0 +1,12 @@
+[
+{
+  "directory": "C:/CHANGERS/smartcam/app/.cxx/Debug/3m5je1h6/armeabi-v7a",
+  "command": "C:\\Users\\TEETHBOX\\AppData\\Local\\Android\\Sdk\\ndk\\26.1.10909125\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi28 --sysroot=C:/Users/TEETHBOX/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dsmartcam_native_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++20 -fno-limit-debug-info  -fPIC -O3 -ffast-math -ftree-vectorize -o CMakeFiles\\smartcam_native.dir\\native-lib.cpp.o -c C:\\CHANGERS\\smartcam\\app\\src\\main\\cpp\\native-lib.cpp",
+  "file": "C:\\CHANGERS\\smartcam\\app\\src\\main\\cpp\\native-lib.cpp"
+},
+{
+  "directory": "C:/CHANGERS/smartcam/app/.cxx/Debug/3m5je1h6/armeabi-v7a",
+  "command": "C:\\Users\\TEETHBOX\\AppData\\Local\\Android\\Sdk\\ndk\\26.1.10909125\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi28 --sysroot=C:/Users/TEETHBOX/AppData/Local/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dsmartcam_native_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++20 -fno-limit-debug-info  -fPIC -O3 -ffast-math -ftree-vectorize -o CMakeFiles\\smartcam_native.dir\\burst_pipeline.cpp.o -c C:\\CHANGERS\\smartcam\\app\\src\\main\\cpp\\burst_pipeline.cpp",
+  "file": "C:\\CHANGERS\\smartcam\\app\\src\\main\\cpp\\burst_pipeline.cpp"
+}
+]

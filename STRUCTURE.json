@@ -1,0 +1,38 @@
+{
+  "project_name": "smartcam",
+  "modules": {
+    "app": "Compose UI shell, navigation, preview screen, settings, debug surfaces",
+    "camera-core": "CameraX shell plus Camera2 interop and metadata routing",
+    "device-capability": "Capability probe and policy profile selection",
+    "burst-manager": "Ring buffer and burst orchestration",
+    "frame-score": "Sharpness, motion, clipping, reference selection",
+    "alignment-engine": "Registration and confidence maps",
+    "merge-engine": "Temporal denoise and exposure fusion",
+    "tone-color": "AWB, tone mapping, local contrast, sharpening",
+    "stabilization": "Gyro ingest and future RS hooks",
+    "export-engine": "JPEG/DNG and metadata persistence",
+    "eval-harness": "Benchmarks, debug outputs, regression checks",
+    "native-core": "NDK/C++ kernels",
+    "native-tests": "Standalone native smoke tests for burst scoring starter logic",
+    "scripts": "Repo verification and bootstrap helpers"
+  },
+  "key_docs": [
+    "CLAUDE_COWORK_START_HERE.md",
+    "ARCHITECTURE.md",
+    "TECH_STACK_DECISIONS.md",
+    "RESEARCH_TRANSLATION.md",
+    "MVP_PLAN.md",
+    "RISK_REGISTER.md",
+    "TASKS_BACKLOG.md",
+    "AGENTS.md",
+    "ANTIGRAVITY_START_HERE.md"
+  ],
+  "pipeline_order": [
+    "capture",
+    "frame_scoring",
+    "alignment",
+    "merge",
+    "tone_color",
+    "export"
+  ]
+}

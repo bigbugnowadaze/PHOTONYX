@@ -1,0 +1,58 @@
+{
+  "phases": [
+    {
+      "id": "phase0",
+      "title": "Foundation",
+      "tasks": [
+        "Android shell scaffold",
+        "Preview screen",
+        "Capability probe",
+        "Metadata logging",
+        "Debug outputs"
+      ]
+    },
+    {
+      "id": "phase1",
+      "title": "Burst Capture",
+      "tasks": [
+        "Ring buffer",
+        "Burst policies",
+        "Frame packet abstraction",
+        "Pre/post shutter sequencing"
+      ]
+    },
+    {
+      "id": "phase2",
+      "title": "Scoring and Alignment",
+      "tasks": [
+        "Sharpness score",
+        "Motion score",
+        "Reference selection",
+        "Alignment baseline",
+        "Confidence maps"
+      ]
+    },
+    {
+      "id": "phase3",
+      "title": "Merge and Finish",
+      "tasks": [
+        "Temporal denoise merge",
+        "Exposure fusion merge",
+        "Tone map",
+        "AWB path",
+        "JPEG export"
+      ]
+    },
+    {
+      "id": "phase4",
+      "title": "Advanced",
+      "tasks": [
+        "RAW path",
+        "Gyro prior",
+        "Zoom fusion",
+        "Tiny face helper",
+        "Portrait helper (optional)"
+      ]
+    }
+  ]
+}

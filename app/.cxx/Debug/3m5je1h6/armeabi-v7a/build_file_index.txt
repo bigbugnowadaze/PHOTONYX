@@ -1,0 +1,1 @@
+C:\CHANGERS\smartcam\app\src\main\cpp\CMakeLists.txt

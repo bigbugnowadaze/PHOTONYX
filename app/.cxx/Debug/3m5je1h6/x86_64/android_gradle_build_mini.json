@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\CHANGERS\\smartcam\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\TEETHBOX\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\CHANGERS\\smartcam\\app\\.cxx\\Debug\\3m5je1h6\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\TEETHBOX\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\CHANGERS\\smartcam\\app\\.cxx\\Debug\\3m5je1h6\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "smartcam_native::@6890427a1f51a3e7e1df": {
+      "artifactName": "smartcam_native",
+      "abi": "x86_64",
+      "output": "C:\\CHANGERS\\smartcam\\app\\build\\intermediates\\cxx\\Debug\\3m5je1h6\\obj\\x86_64\\libsmartcam_native.so",
+      "runtimeFiles": []
+    }
+  }
+}
